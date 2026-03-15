@@ -1,0 +1,5 @@
+{
+  "name": "SmartPDF Editor",
+  "description": "A modern mobile PDF editor optimized for iOS and Android with simple, fast editing tools.",
+  "requestFramePermissions": ["camera"]
+}
